@@ -1,4 +1,24 @@
 # Purpose
+This repository acts as a centralized place to put some of the helper scripts used in the project as well as contains the framework for the centralized Streamlit app that was going to be used to manage the project from weight estimation to model training and storage, but this was never fully realized. 
+
+Inside of the src folder are some helper scripts used in visualizing images like rgb_thermal_sync_viewer3 which places rgb images next to thermal ones simultaneously for inspection, and thermal_to_png which converts the .npy thermal files into inferno colour mapped png files. 
+
+Refer to individual files to learn more about them. 
+
+# Branches
+As of 30/12/2026 there are three additional branches existing within this repo. They are briefly described below
+
+mtufail-weight-development - A branch created by Dr. Tufail that was used to store additional scripts and code for use in the weight estimation algorithm.
+
+newDLCproject - A branch created by Jake that was used to experiment with DLC dataset version control to be possibly implemented into the project to help manage created datasets used in model training, validation, and testing. This allowed for DVC to be initialized in the main branch and no longer remains relevant to further development.
+
+weightEstimation - An old branch created by Jake as I tinkered with solutions to the weight estimation feature present within the Streamlit app also stored in this repo. The solutions I had attempted were not further pursued and other avenues of weight estimation were followed, making this branch largely irrelevant to further development, except for that it has features to allow for .raw files to be uploaded into the weight estimation page. 
+
+
+
+JT 30/12/2026 - Almost everything below that has to do with the Streamlit app is unfinished and unused with the MongoDB not even having been set up at all. So while the app can be launched many of the features do not work as intented or are absent.
+
+# Purpose
 This is a project that aims to help manage, train models and annotate images.
 
 ## Default ports

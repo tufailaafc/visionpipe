@@ -16,6 +16,12 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
 from PIL import Image
 
+"""
+This file is a tkinter Python script that creates a GUI that allows the user to view RGB and thermal
+images side by side after providing relevant RGB and thermal image directories where images share the same RFID
+and timestamp to identify pairs. From the GUI pairs can by synchronously deleted, flagged, and more.
+"""
+
 
 class RGBThermalSyncViewer:
     def __init__(self, root):
